@@ -1014,7 +1014,7 @@ aside .form-row{grid-template-columns:1fr}
 .trust-items li + li{border-left:1px solid var(--line)!important;padding-left:22px!important}
 
 /* Fact pills on inner page heroes: highlight Available 24/7 */
-.fact-pills .fact-pill-247{background:var(--orange-dark);color:#fff;border-color:var(--orange-dark);font-weight:800}
+.fact-pills .fact-pill-247{background:#b43d0a;color:#fff;border-color:#b43d0a;font-weight:800}
 .fact-pills .fact-pill-247 .fact-pill-dot{background:#fff}
 
 /* Footer 24/7 emphasis */
@@ -1098,7 +1098,7 @@ aside .form-row{grid-template-columns:1fr}
   width:9px;height:9px;border-radius:999px;border:0;padding:0;
   background:#d2c8be;cursor:pointer;transition:width .2s,background-color .2s;
 }
-.how-dot.is-active{width:24px;background:var(--orange-dark)}
+.how-dot.is-active{width:24px;background:#b43d0a}
 
 /* Mobile Overrides (<= 900px) */
 @media (max-width:900px){
@@ -1214,3 +1214,7 @@ aside .form-row{grid-template-columns:1fr}
 @media (prefers-reduced-motion: reduce){
   .how-carousel .step.is-active{animation:none!important}
 }
+/* v16.1 micro-polish: active dot contrast, dark CTA tel-link contrast, FAQ summary right clearance */
+.svc-card-cta .tel-link,.side-card-cta .tel-link{color:#ffbe8a!important}
+.svc-card-cta .tel-link:hover,.side-card-cta .tel-link:hover{color:#fff!important}
+.faq-acc summary{padding-right:48px!important}
