@@ -328,4 +328,82 @@
       });
     });
   });
+
+  /* Mobile rotating carousel for How It Works (<= 900px) */
+  document.querySelectorAll('[data-how-carousel]').forEach(function (root) {
+    var slides = Array.prototype.slice.call(root.querySelectorAll('[data-how-slide]'));
+    var dots = Array.prototype.slice.call(root.querySelectorAll('[data-how-dot]'));
+    var section = root.closest('.how-it-works') || root;
+    var prevBtn = section.querySelector('[data-how-prev]');
+    var nextBtn = section.querySelector('[data-how-next]');
+    if (slides.length < 2) return;
+
+    var mqMobile = window.matchMedia('(max-width: 900px)');
+    var mqReduced = window.matchMedia('(prefers-reduced-motion: reduce)');
+    var current = 0;
+    var timer = null;
+    var paused = false;
+
+    function show(idx) {
+      current = (idx + slides.length) % slides.length;
+      slides.forEach(function (el, i) {
+        el.classList.toggle('is-active', i === current);
+      });
+      dots.forEach(function (d, i) {
+        var on = i === current;
+        d.classList.toggle('is-active', on);
+        d.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+    }
+
+    function stopTimer() {
+      if (timer) {
+        clearInterval(timer);
+        timer = null;
+      }
+    }
+
+    function startTimer() {
+      stopTimer();
+      if (!mqMobile.matches || mqReduced.matches || paused) return;
+      timer = setInterval(function () {
+        show(current + 1);
+      }, 4500);
+    }
+
+    if (prevBtn) prevBtn.addEventListener('click', function () { show(current - 1); startTimer(); });
+    if (nextBtn) nextBtn.addEventListener('click', function () { show(current + 1); startTimer(); });
+    dots.forEach(function (dot, i) {
+      dot.addEventListener('click', function () { show(i); startTimer(); });
+    });
+
+    section.addEventListener('mouseenter', function () { paused = true; stopTimer(); });
+    section.addEventListener('mouseleave', function () { paused = false; startTimer(); });
+    section.addEventListener('focusin', function () { paused = true; stopTimer(); });
+    section.addEventListener('focusout', function () { paused = false; startTimer(); });
+
+    var touchStartX = null;
+    root.addEventListener('touchstart', function (e) {
+      paused = true;
+      stopTimer();
+      if (e.touches && e.touches.length) touchStartX = e.touches[0].clientX;
+    }, { passive: true });
+    root.addEventListener('touchend', function (e) {
+      if (touchStartX !== null && e.changedTouches && e.changedTouches.length) {
+        var dx = e.changedTouches[0].clientX - touchStartX;
+        if (Math.abs(dx) >= 40) {
+          show(dx < 0 ? current + 1 : current - 1);
+        }
+      }
+      touchStartX = null;
+      paused = false;
+      startTimer();
+    }, { passive: true });
+
+    mqMobile.addEventListener('change', startTimer);
+    mqReduced.addEventListener('change', startTimer);
+
+    show(0);
+    startTimer();
+  });
 })();

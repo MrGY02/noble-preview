@@ -984,3 +984,233 @@ aside .form-row{grid-template-columns:1fr}
 .quote-form[hidden],.form-confirm[hidden]{display:none!important}
 .sym-panel .tel-link,.site-footer .tel-link,.final-cta .tel-link,.page-hero .tel-link,.hero .tel-link{color:#ffbe8a!important}
 .sym-panel .tel-link:hover,.site-footer .tel-link:hover,.final-cta .tel-link:hover,.page-hero .tel-link:hover,.hero .tel-link:hover{color:#fff!important}
+
+
+/* ============================================================
+   v16 Polish: 24/7 high-confidence trust bar, Proof without reviews,
+   less decoration, 2-col mobile / 4-col desktop Service Areas grid,
+   mobile rotating How It Works carousel, and compact mobile rhythm
+   ============================================================ */
+
+/* Unified high-confidence Trust Bar (all 42 pages) */
+.trust-strip{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:14px 0}
+.trust-strip-home{border-top:0;border-bottom:1px solid var(--line);padding:18px 0}
+.trust-bar{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.trust-247{
+  display:inline-flex;align-items:center;justify-content:center;gap:9px;
+  background:var(--charcoal);color:#fff;
+  font-family:var(--head);font-weight:800;font-size:14px;letter-spacing:.01em;
+  padding:9px 16px;border-radius:999px;white-space:nowrap;flex:none;
+}
+.trust-dot{width:8px;height:8px;border-radius:50%;background:#ff8a3d;flex:none;box-shadow:0 0 0 3px rgba(255,138,61,.25)}
+.trust-items{
+  list-style:none;margin:0;padding:0!important;
+  display:flex!important;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:8px 22px;flex:1;
+}
+.trust-items li{
+  display:inline-flex!important;align-items:center;justify-content:center;
+  padding:0!important;border:0!important;font-size:14.5px;font-weight:700;color:var(--ink);
+}
+.trust-items li + li{border-left:1px solid var(--line)!important;padding-left:22px!important}
+
+/* Fact pills on inner page heroes: highlight Available 24/7 */
+.fact-pills .fact-pill-247{background:var(--orange-dark);color:#fff;border-color:var(--orange-dark);font-weight:800}
+.fact-pills .fact-pill-247 .fact-pill-dot{background:#fff}
+
+/* Footer 24/7 emphasis */
+.footer-facts .footer-247{color:#ffbe8a;font-weight:700}
+
+/* Less decoration on Service Cards */
+.svc-card{padding:22px 24px;border-radius:14px}
+.svc-card-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:6px}
+.svc-card-head h3{margin:0;font-size:19px}
+.svc-card-head .svc-link{display:none;margin:0;padding:0}
+.svc-desc{margin:0 0 12px;color:#4a443d;font-size:15px;line-height:1.48}
+.svc-more{margin-top:auto;display:inline-flex;align-items:center;gap:6px;font-family:var(--head);font-weight:700;font-size:14px;color:var(--link)}
+.svc-more svg{width:15px;height:15px}
+
+/* Proof without reviews (Homepage Story + Stats + 4-Photo Craftsmanship Strip) */
+.proof-section{background:#fff}
+.proof-story-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:40px;align-items:start;margin-bottom:28px}
+.proof-copy h2{font-size:clamp(26px,2.8vw,36px);line-height:1.12;letter-spacing:-.025em;margin:0 0 14px}
+.proof-copy p{font-size:16.5px;line-height:1.58;color:#3d3832;margin:0 0 12px}
+.proof-copy .more-link{margin:16px 0 0}
+.proof-stats{
+  margin:0;padding:0;display:grid;grid-template-columns:1fr;gap:0;
+  border-top:2px solid var(--charcoal);
+}
+.proof-stat{padding:14px 0;border-bottom:1px solid var(--line);display:flex;align-items:baseline;justify-content:space-between;gap:14px}
+.proof-stat dt{font-family:var(--head);font-size:26px;font-weight:800;line-height:1;color:var(--ink);letter-spacing:-.02em;white-space:nowrap}
+.proof-stat dd{margin:0;font-size:14.5px;color:#4a443d;text-align:right;line-height:1.35}
+
+.proof-gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-bottom:28px}
+.proof-photo{margin:0;background:var(--alt);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.proof-photo img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+.proof-photo figcaption{padding:9px 11px;font-size:13px;line-height:1.35;color:#4a443d;font-weight:600}
+
+/* Compact editorial Guides strip */
+.guides-strip{border-top:1px solid var(--line);padding-top:20px}
+.guides-strip-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:10px}
+.guides-strip-head h3{font-size:18px;margin:0;color:var(--ink)}
+.guides-strip-head a{display:inline-flex;align-items:center;gap:5px;font-family:var(--head);font-weight:700;font-size:14px;color:var(--link);text-decoration:none}
+.guides-strip-head a:hover{text-decoration:underline}
+.guides-strip-head svg{width:14px;height:14px}
+.guides-strip-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px 18px}
+.guides-strip-list a{color:var(--ink);font-size:15px;font-weight:600;text-decoration:none;display:block;padding:8px 0;border-bottom:1px solid var(--line)}
+.guides-strip-list a:hover{color:var(--link);border-bottom-color:var(--orange)}
+
+/* Service Areas Grid: 4 columns on desktop, clean 2 columns on mobile */
+.town-pills{
+  display:grid!important;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:10px;
+}
+.town-pills li{min-width:0;display:flex}
+.town-pill{
+  width:100%;
+  display:inline-flex;
+  align-items:center;
+  justify-content:flex-start;
+  gap:8px;
+  padding:11px 14px;
+  font-size:14.5px;
+  font-weight:700;
+  white-space:nowrap;
+  overflow:hidden;
+  text-overflow:ellipsis;
+  box-sizing:border-box;
+}
+.pill-text{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pill-text span{white-space:nowrap}
+
+/* How It Works: 3-column desktop row + mobile rotating carousel */
+.how-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:20px}
+.how-head .sec-title{margin:0}
+.how-nav{display:none;align-items:center;gap:8px}
+.how-btn{
+  width:34px;height:34px;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--ink);font-size:20px;line-height:1;font-weight:700;
+  display:inline-grid;place-items:center;cursor:pointer;
+}
+.how-btn:hover,.how-btn:focus-visible{border-color:var(--orange);color:var(--link)}
+.how-dots{display:none;justify-content:center;align-items:center;gap:8px;margin-top:12px}
+.how-dot{
+  width:9px;height:9px;border-radius:999px;border:0;padding:0;
+  background:#d2c8be;cursor:pointer;transition:width .2s,background-color .2s;
+}
+.how-dot.is-active{width:24px;background:var(--orange-dark)}
+
+/* Mobile Overrides (<= 900px) */
+@media (max-width:900px){
+  /* Compact high-confidence Trust Bar: full-width 24/7 top badge + 2x2 grid */
+  .trust-strip,.trust-strip-home{padding:12px 0}
+  .trust-bar{flex-direction:column;align-items:stretch;gap:8px}
+  .trust-247{width:100%;border-radius:10px;padding:9px 14px;font-size:14px}
+  .trust-items{
+    display:grid!important;
+    grid-template-columns:repeat(2,minmax(0,1fr))!important;
+    gap:6px!important;
+    padding:0!important;
+  }
+  .trust-items li{
+    background:var(--alt);
+    border:1px solid var(--line)!important;
+    border-radius:8px;
+    padding:8px 10px!important;
+    font-size:12.8px!important;
+    font-weight:700;
+    text-align:center;
+    justify-content:center!important;
+    line-height:1.25;
+  }
+  .trust-items li + li{border-left:1px solid var(--line)!important;border-top:1px solid var(--line)!important;padding-left:10px!important}
+
+  /* Tighter mobile section rhythm */
+  .section{padding:28px 0}
+  .sec-title{font-size:24px;margin-bottom:14px}
+  .sec-title-sm{font-size:22px;margin-bottom:12px}
+  .quick-answer{padding:10px 0 20px}
+  .quick-answer-box{padding:14px 16px}
+  .quick-answer-box h2{font-size:19px;margin-bottom:6px}
+  .qa-lead-answer{font-size:14.5px;line-height:1.48}
+
+  /* Compact Urgent Tiles on mobile */
+  .home-hero .tiles,.tiles{gap:8px}
+  .tile{padding:12px 12px;border-radius:12px}
+  .tile-icon{width:30px;height:30px;border-radius:8px;margin-bottom:6px}
+  .tile-icon img{width:16px;height:16px}
+  .tile h3{font-size:15px;margin-bottom:2px}
+  .tile-desc{font-size:12.5px;line-height:1.32;margin-bottom:6px}
+  .tile-link,.tile-911{font-size:13px}
+
+  /* Compact editorial Service list on mobile */
+  .svc-grid-3,.svc-grid-2{grid-template-columns:1fr;gap:8px}
+  .svc-card{padding:12px 14px;border-radius:11px}
+  .svc-card-head{margin-bottom:3px}
+  .svc-card-head h3{font-size:16.5px}
+  .svc-card-head .svc-link{display:inline-flex;color:var(--link)}
+  .svc-desc{font-size:13.5px;line-height:1.38;margin:0}
+  .svc-more{display:none}
+  .svc-card-cta{padding:16px 16px}
+  .svc-card-cta h3{font-size:17px;margin-bottom:4px}
+  .svc-card-cta p{font-size:13.8px;margin-bottom:12px}
+
+  /* Mobile How It Works rotating carousel (1 step visible at a time) */
+  .how-head{margin-bottom:12px}
+  .how-nav{display:inline-flex}
+  .how-dots{display:flex}
+  .how-carousel .steps{display:block!important;position:relative}
+  .how-carousel .step{display:none;padding:16px 18px;border-radius:12px}
+  .how-carousel .step.is-active{display:block;animation:howFade .28s ease}
+  .how-carousel .step h3{font-size:17px;margin-bottom:4px}
+  .how-carousel .step p{font-size:14.2px;line-height:1.45;margin:0}
+
+  /* Proof section on mobile */
+  .proof-story-grid{grid-template-columns:1fr;gap:16px;margin-bottom:16px}
+  .proof-copy h2{font-size:24px;margin-bottom:10px}
+  .proof-copy p{font-size:14.8px;line-height:1.5;margin-bottom:8px}
+  .proof-stats{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;border-top:0}
+  .proof-stat{
+    flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:2px;
+    padding:10px 10px;border:1px solid var(--line);border-radius:10px;background:var(--alt);
+  }
+  .proof-stat dt{font-size:19px}
+  .proof-stat dd{font-size:11.8px;text-align:left;line-height:1.25}
+  .proof-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-bottom:16px}
+  .proof-photo figcaption{padding:6px 8px;font-size:11.8px;line-height:1.28}
+  .guides-strip{padding-top:14px}
+  .guides-strip-list{grid-template-columns:1fr;gap:2px}
+  .guides-strip-list a{font-size:14px;padding:7px 0}
+
+  /* Clean 2-column Service Areas Grid on mobile */
+  .town-pills{
+    grid-template-columns:repeat(2,minmax(0,1fr))!important;
+    gap:8px!important;
+  }
+  .town-pill{
+    padding:9px 9px!important;
+    font-size:13px!important;
+    gap:6px!important;
+    border-radius:10px;
+  }
+  .pill-dot{width:6px;height:6px}
+
+  /* Compact FAQ + Final CTA on mobile */
+  .qa-grid{gap:14px}
+  .qa-side h2{font-size:23px;margin-bottom:6px}
+  .qa-intro{font-size:14.5px;margin-bottom:12px}
+  .qa-side .btn{padding:10px 16px;font-size:14.5px}
+  .faq-acc summary{padding:12px 14px;font-size:15px}
+  .faq-acc p{padding:0 14px 12px;font-size:14px}
+  .final-cta{padding:36px 0}
+  .final-cta h2{font-size:26px;margin-bottom:8px}
+  .final-cta p{font-size:15px;margin-bottom:18px}
+}
+
+@keyframes howFade{
+  from{opacity:.25;transform:translateY(3px)}
+  to{opacity:1;transform:none}
+}
+@media (prefers-reduced-motion: reduce){
+  .how-carousel .step.is-active{animation:none!important}
+}
