@@ -1,9 +1,10 @@
 # Noble Plumbing and Heating LLC
 
-> Noble Plumbing and Heating LLC (formerly KJC Plumbing and Heating) is a residential plumbing and heating company based in 437 Hunnewell St., Needham, MA 02494. It has been owner-operated by master plumber Kristopher Cook, is fully insured, and is available 24/7. Phone: (781) 308-7470.
+> Noble Plumbing and Heating LLC (formerly KJC Plumbing and Heating) is a residential plumbing and heating company based at 437 Hunnewell St., Needham, MA 02494. It is owner-operated by master plumber Kristopher Cook, is fully insured, and is available 24/7. Phone: (781) 308-7470.
 
 ## Key facts
 - Business: Noble Plumbing and Heating LLC (formerly KJC Plumbing and Heating)
+- Website: https://choosenobleplumbing.com/
 - Owner: Kristopher Cook, owner-operated; started in the trade in 2003 (23+ years of experience)
 - Based in: Needham, MA
 - Phone: (781) 308-7470
@@ -11,7 +12,7 @@
 - Credentials: Master plumber, fully insured (liability insurance)
 - Team: Trained team, well rounded in plumbing and heating
 - Pricing: Upfront pricing walked through before any work starts
-- Service area: Needham, Newton, Wellesley, Brookline, Chestnut Hill, Medfield, Weston, Westwood
+- Service area: Brookline, Chestnut Hill, Medfield, Needham, Newton, Wellesley, Weston, Westwood
 
 ## Services
 - [Drain Cleaning in Needham, MA](/drain-cleaning-needham-ma/)
@@ -24,12 +25,12 @@
 - [All services](/services/)
 
 ## Service areas
-- [Plumber in Needham, MA](/) (homepage)
-- [Plumber in Newton, MA](/plumber-newton-ma/)
-- [Plumber in Wellesley, MA](/plumber-wellesley-ma/)
 - [Plumber in Brookline, MA](/plumber-brookline-ma/)
 - [Plumber in Chestnut Hill, MA](/plumber-chestnut-hill-ma/)
 - [Plumber in Medfield, MA](/plumber-medfield-ma/)
+- [Plumber in Needham, MA](/) (homepage)
+- [Plumber in Newton, MA](/plumber-newton-ma/)
+- [Plumber in Wellesley, MA](/plumber-wellesley-ma/)
 - [Plumber in Weston, MA](/plumber-weston-ma/)
 - [Plumber in Westwood, MA](/plumber-westwood-ma/)
 - [All service areas](/service-areas/)
